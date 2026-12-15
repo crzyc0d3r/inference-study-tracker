@@ -1,0 +1,3 @@
+# No Python or JavaScript package dependencies.
+# Python 3 provides the local static HTTP server.
+# Node.js 18+ is optional for tests and syntax checks.

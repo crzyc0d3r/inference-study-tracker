@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Inference Study Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">Inference Study Tracker</p>
+      <h1>One service.<br>Fifty study sessions.</h1>
+      <p class="intro">A ten-week path through inference mechanics, measurement, optimization, and operations. Keep your progress here as you build.</p>
+      <div class="summary" aria-live="polite"><strong id="total">0 / 50</strong><span>sessions complete</span><span id="percentage">0%</span></div>
+      <progress id="progress" max="50" value="0" aria-label="Overall study progress"></progress>
+      <p class="storage" id="storage">Progress stays in this browser. Export a copy to move it elsewhere.</p>
+    </header>
+    <div class="toolbar" aria-label="Manage progress">
+      <button id="export" type="button">Export progress</button>
+      <label class="file-button" for="import">Import progress</label><input id="import" type="file" accept=".json,application/json">
+      <button id="reset" class="quiet" type="button">Reset progress</button>
+    </div>
+    <p id="notice" role="status" aria-live="polite"></p>
+    <nav id="navigation" aria-label="Study weeks"></nav>
+    <div id="weeks"></div>
+    <footer>Checking a session records your own completion. This tracker does not run inference, benchmark hardware, or deploy services. Study prompts are adapted independently from the <a href="https://github.com/patchy631/time-to-first-token" target="_blank" rel="noopener">open inference roadmap</a>.</footer>
+    <noscript>This tracker needs JavaScript for progress and import/export.</noscript>
+  </main>
+</body>
+</html>
