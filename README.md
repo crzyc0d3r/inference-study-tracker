@@ -50,16 +50,7 @@ are limited to 20 KB. A valid imported selection replaces existing progress.
 | `requirements.txt` | Declares the dependency-free static app and Python server requirement. |
 | `.gitignore` | Excludes caches, environment files, and exported progress. |
 
-```mermaid
-flowchart LR
-    C[Curriculum and stable session IDs] --> U[Browser checklist]
-    U --> V[Validated progress state]
-    V --> P[Weekly and total progress]
-    V <--> L[Browser localStorage]
-    V --> E[Download JSON backup]
-    I[Selected JSON file] --> X[Strict validation]
-    X -->|Valid only| V
-```
+![Study sessions use stable IDs to validate browser progress and imported JSON before updating the checklist.](docs/architecture.svg)
 
 ## Verify
 
